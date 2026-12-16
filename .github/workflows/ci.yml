@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [master]
 
+# Least privilege by default; jobs that need more (deploy-docs) widen it themselves.
+permissions:
+  contents: read
+
 jobs:
   build:
     name: Lint, Test & Build
