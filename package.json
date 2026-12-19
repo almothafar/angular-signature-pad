@@ -42,7 +42,7 @@
     "eslint": "^10.17.0",
     "ng-packagr": "^22.3.0",
     "playwright": "^1.66.0",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2"
